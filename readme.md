@@ -320,4 +320,5 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 - Express.js
 - MySQL
 - JWT
-- bcryptjs
+- bcryptjs#   B a c k e n d - U T N  
+ 
